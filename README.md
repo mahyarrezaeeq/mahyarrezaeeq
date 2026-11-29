@@ -49,7 +49,7 @@ src="https://skillicons.dev/icons?i=html,css,react" />
 
 ## 💻 Languages & Technologies
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mhhyarrr&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mahyarrezaeeq&layout=compact&theme=tokyonight)
 
 ## 🌱 Currently Learning
 
