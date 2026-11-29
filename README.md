@@ -46,6 +46,11 @@ src="https://skillicons.dev/icons?i=html,css,react" />
   <img src="https://skillicons.dev/icons?i=linux,git,github,vscode,claude" />
 </p>
 
+
+## 💻 Languages & Technologies
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mhhyarrr&layout=compact&theme=tokyonight)
+
 ## 🌱 Currently Learning
 
 - Python Advanced Concepts
