@@ -2,7 +2,7 @@
 <h1 align="center">Hi, I'm Mahyar 👋</h1>
 
 <h3 align="center">
-  Computer Science Student | Aspiring Backend Developer
+  Computer Science Student | Aspiring AI Product Engineer
 </h3>
 
 <p align="center">
